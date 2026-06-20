@@ -1,0 +1,290 @@
+# End time: 14:06:32 on May 22,2026, Elapsed time: 0:00:11
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 -l n_wr_rd_output.log top -sv_lib C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi 
+# Start time: 14:06:32 on May 22,2026
+# Loading C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_14356\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.list_svh_unit
+# Loading work.top
+# Loading work.apb_intf
+# Loading work.apb
+# Compiling C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_14356\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_14356\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi.dll
+# UVM_INFO C:/uvm-1.2/src/base/uvm_root.svh(392) @ 0: reporter [UVM/RELNOTES] 
+# ----------------------------------------------------------------
+# UVM-1.2
+# (C) 2007-2014 Mentor Graphics Corporation
+# (C) 2007-2014 Cadence Design Systems, Inc.
+# (C) 2006-2014 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# (C) 2013-2014 NVIDIA Corporation
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO @ 0: reporter [RNTST] Running test n_wr_test...
+# UVM_INFO apb_test.sv(13) @ 0: uvm_test_top [n_wr_test] build phase is excuted
+# UVM_INFO apb_env.sv(15) @ 0: uvm_test_top.env [apb_env] build pahse
+# UVM_INFO apb_env.sv(19) @ 0: uvm_test_top.env [apb_env] connect phase is excuted
+# UVM_INFO C:/uvm-1.2/src/base/uvm_root.svh(579) @ 0: reporter [UVMTOP] UVM testbench topology:
+# --------------------------------------------------------------
+# Name                       Type                    Size  Value
+# --------------------------------------------------------------
+# uvm_test_top               n_wr_test               -     @339 
+#   env                      apb_env                 -     @352 
+#     agent                  apb_agent               -     @363 
+#       cov                  apb_cov                 -     @559 
+#         analysis_imp       uvm_analysis_imp        -     @568 
+#       drv                  apb_drv                 -     @521 
+#         rsp_port           uvm_analysis_port       -     @540 
+#         seq_item_port      uvm_seq_item_pull_port  -     @530 
+#       mon                  apb_mon                 -     @550 
+#         ap_port            uvm_analysis_port       -     @580 
+#       sqr                  uvm_sequencer           -     @384 
+#         rsp_export         uvm_analysis_export     -     @393 
+#         seq_item_export    uvm_seq_item_pull_imp   -     @511 
+#         arbitration_queue  array                   0     -    
+#         lock_queue         array                   0     -    
+#         num_last_reqs      integral                32    'd1  
+#         num_last_rsps      integral                32    'd1  
+#     sbd                    apb_sbd                 -     @372 
+#       analysis_export      uvm_analysis_imp        -     @595 
+# --------------------------------------------------------------
+# 
+# UVM_INFO apb_mon.sv(22) @ 0: uvm_test_top.env.agent.mon [apb_mon] monitor functionality started
+# UVM_INFO apb_seq_lib.sv(10) @ 0: uvm_test_top.env.agent.sqr@@seq [BASE_SEQ] pre body
+# UVM_INFO apb_drv.sv(29) @ 15: uvm_test_top.env.agent.drv [apb_drv] drive functionality started
+# --------------------------------------
+# Name      Type        Size  Value     
+# --------------------------------------
+# tx        apb_tx      -     @664      
+#   pwrite  wr_en_type  1     WRITE_TX  
+#   paddr   integral    6     'h24      
+#   pwdata  integral    32    'h5c65a18b
+#   prdata  integral    32    'h0       
+# --------------------------------------
+# --------------------------------------
+# Name      Type        Size  Value     
+# --------------------------------------
+# tx        apb_tx      -     @668      
+#   pwrite  wr_en_type  1     WRITE_TX  
+#   paddr   integral    6     'h24      
+#   pwdata  integral    32    'h5c65a18b
+#   prdata  integral    32    'h0       
+# --------------------------------------
+# UVM_INFO apb_drv.sv(29) @ 65: uvm_test_top.env.agent.drv [apb_drv] drive functionality started
+# --------------------------------------
+# Name      Type        Size  Value     
+# --------------------------------------
+# tx        apb_tx      -     @679      
+#   pwrite  wr_en_type  1     WRITE_TX  
+#   paddr   integral    6     'h3b      
+#   pwdata  integral    32    'hdc55805e
+#   prdata  integral    32    'h0       
+# --------------------------------------
+# --------------------------------------
+# Name      Type        Size  Value     
+# --------------------------------------
+# tx        apb_tx      -     @683      
+#   pwrite  wr_en_type  1     WRITE_TX  
+#   paddr   integral    6     'h3b      
+#   pwdata  integral    32    'hdc55805e
+#   prdata  integral    32    'h0       
+# --------------------------------------
+# UVM_INFO apb_drv.sv(29) @ 125: uvm_test_top.env.agent.drv [apb_drv] drive functionality started
+# --------------------------------------
+# Name      Type        Size  Value     
+# --------------------------------------
+# tx        apb_tx      -     @693      
+#   pwrite  wr_en_type  1     WRITE_TX  
+#   paddr   integral    6     'h0       
+#   pwdata  integral    32    'ha06159c6
+#   prdata  integral    32    'h0       
+# --------------------------------------
+# --------------------------------------
+# Name      Type        Size  Value     
+# --------------------------------------
+# tx        apb_tx      -     @697      
+#   pwrite  wr_en_type  1     WRITE_TX  
+#   paddr   integral    6     'h0       
+#   pwdata  integral    32    'ha06159c6
+#   prdata  integral    32    'h0       
+# --------------------------------------
+# UVM_INFO apb_seq_lib.sv(18) @ 185: uvm_test_top.env.agent.sqr@@seq [BASE_SEQ] post body
+# UVM_INFO C:/uvm-1.2/src/base/uvm_objection.svh(1270) @ 235: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# **************TESTCASE IS FAILED **************
+# 	matches :- 0 || mismathes :- 0
+# UVM_INFO C:/uvm-1.2/src/base/uvm_report_server.svh(847) @ 235: reporter [UVM/REPORT/SERVER] 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   13
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [BASE_SEQ]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVM/RELNOTES]     1
+# [UVMTOP]     1
+# [apb_drv]     3
+# [apb_env]     2
+# [apb_mon]     1
+# [n_wr_test]     1
+# 
+# ** Note: $finish    : C:/uvm-1.2/src/base/uvm_root.svh(517)
+#    Time: 235 ns  Iteration: 67  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/uvm-1.2/src/base/uvm_root.svh line 517
+do run.do
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 14:07:19 on May 22,2026
+# vlog -reportprogress 300 list.svh "+incdir+C:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package list_svh_unit
+# -- Importing package uvm_pkg
+# -- Compiling module apb
+# -- Compiling interface apb_intf
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 14:07:21 on May 22,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vopt 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 14:07:21 on May 22,2026
+# vopt -reportprogress 300 work.top "+cover=fcbest" -o n_wr_rd_test_result 
+# 
+# Top level modules:
+# 	top
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# 
+# Analyzing design...
+# -- Loading module top
+# -- Loading interface apb_intf
+# -- Loading module apb
+# ** Warning: (vopt-13408) Code coverage will be disabled for some DUs/packages/classes and source files.
+# Incremental compilation check found no design-units have changed.
+# Optimized design name is n_wr_rd_test_result
+# End time: 14:07:22 on May 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 1
+# Saving coverage database on exit...
+# End time: 14:07:23 on May 22,2026, Elapsed time: 0:00:51
+# Errors: 0, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=n_wr_rd_test" 
+# Start time: 14:07:23 on May 22,2026
+# Loading C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_17632\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing E:/PROTOCOLS/APB/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing E:/PROTOCOLS/APB/work.list_svh_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing E:/PROTOCOLS/APB/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.list_svh_unit
+# Loading work.top
+# Refreshing E:/PROTOCOLS/APB/work.apb_intf
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.apb_intf
+# Refreshing E:/PROTOCOLS/APB/work.apb
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.apb
+# Compiling C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_17632\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_17632\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi.dll
+# ** Error: invalid command name "//vsim"
+# Error in macro ./run.do line 10
+# invalid command name "//vsim"
+#     while executing
+# "//vsim -novopt -suppress 12110  -l n_wr_rd_output.log top -sv_lib  C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi"
+do run.do
+# QuestaSim-64 vlog 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 14:09:44 on May 22,2026
+# vlog -reportprogress 300 list.svh "+incdir+C:/uvm-1.2/src" 
+# -- Compiling package uvm_pkg
+# -- Compiling package list_svh_unit
+# -- Importing package uvm_pkg
+# -- Compiling module apb
+# -- Compiling interface apb_intf
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 14:09:45 on May 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vopt 2024.1 Compiler 2024.02 Feb  1 2024
+# Start time: 14:09:45 on May 22,2026
+# vopt -reportprogress 300 work.top "+cover=fcbest" -o wr_rd_test_result 
+# 
+# Top level modules:
+# 	top
+# Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+# Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+# 
+# Analyzing design...
+# -- Loading module top
+# -- Loading interface apb_intf
+# -- Loading module apb
+# ** Warning: (vopt-13408) Code coverage will be disabled for some DUs/packages/classes and source files.
+# Optimizing 6 design-units (inlining 2/3 module instances):
+# -- Optimizing package uvm_pkg(fast)
+# -- Optimizing package list_svh_unit(fast)
+# -- Inlining interface apb_intf(fast__2)
+# -- Inlining module apb(fast)
+# -- Optimizing module top(fast)
+# ** Note: (vopt-143) Recognized 1 FSM in module "apb(fast)".
+# -- Optimizing interface apb_intf(fast)
+# Optimized design name is wr_rd_test_result
+# End time: 14:09:48 on May 22,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1
+# End time: 14:09:49 on May 22,2026, Elapsed time: 0:02:26
+# Errors: 1, Warnings: 1
+# vsim -novopt -suppress 12110 top -sv_lib C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi "+UVM_TESTNAME=wr_rd_test" 
+# Start time: 14:09:49 on May 22,2026
+# Loading C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_2836\win64_gcc-10.3.0\export_tramp.dll
+# ** Warning: (vsim-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing E:/PROTOCOLS/APB/work.top
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# ** Note: (vsim-8785) UVM-aware debugging capabilities will be disabled since no compiled "questa_uvm_pkg" can be found.
+# This also means that later if you turn on UVM-aware debugging your debug simulations may have
+# different random seeds from your non-debug simulations.
+# Refreshing E:/PROTOCOLS/APB/work.list_svh_unit
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Refreshing E:/PROTOCOLS/APB/work.uvm_pkg
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading sv_std.std
+# Loading work.uvm_pkg
+# Loading work.list_svh_unit
+# Loading work.top
+# Refreshing E:/PROTOCOLS/APB/work.apb_intf
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.apb_intf
+# Refreshing E:/PROTOCOLS/APB/work.apb
+# ** Warning: (vlog-8891) All optimizations are disabled because the -novopt option is in effect. This will cause your simulation to run very slowly. If you are using this switch to preserve visibility for Debug or PLI features, please see the User's Manual section on Preserving Object Visibility with vopt. -novopt option is now deprecated and will be removed in future releases.
+# Loading work.apb
+# Compiling C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_2836\win64_gcc-10.3.0\exportwrapper.c
+# Loading C:/Users/DELL/AppData/Local/Temp\DELL@DESKTOP-0MFCNVE_dpi_2836\win64_gcc-10.3.0\vsim_auto_compile.dll
+# Loading C:/questasim64_2024.1/uvm-1.2/win64/uvm_dpi.dll
